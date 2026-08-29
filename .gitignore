@@ -1,0 +1,38 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Environments
+.venv/
+.venv-build/
+venv/
+env/
+
+# Build & Dist
+build/
+dist/
+release/
+*.spec.bak
+
+# Large model / binaries / local runtime
+bundled_model/
+bundled_backend/
+*.part
+*.gguf
+*.bin
+*.dll
+*.exe
+
+# Database & Logs
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.log
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
